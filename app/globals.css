@@ -169,3 +169,9 @@ body.hero-in-view .floating-whatsapp { visibility:hidden; opacity:0; }
 .contact-section :focus-visible,.editorial-pause :focus-visible { outline-color:#faf3e3; }
 
 .site-header:not(.is-scrolled) :focus-visible { outline-color:#fbf5e9; }
+
+/* nav-contraste: CTA do nav preenchido e links com contraste sobre foto clara (sem sombra/faixa no nav) */
+@media(min-width:901px) {
+  .site-header:not(.is-scrolled) .header-cta { color:#1f2d24; background:#f0dcbc; border-color:#f0dcbc; }
+  .site-header:not(.is-scrolled) .desktop-nav a { text-shadow:0 1px 10px rgba(0,0,0,.55),0 0 2px rgba(0,0,0,.35); }
+}
